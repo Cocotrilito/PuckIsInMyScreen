@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://btsms36e12ug1"]
+
+[node name="Node2D" type="Node2D" unique_id=592504960]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=691117040]
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1468692660]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1954679376]
